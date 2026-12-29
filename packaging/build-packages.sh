@@ -7,7 +7,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 VERSION="${VERSION:-$(sed -n 's/^VERSION ?= //p' "$ROOT/Makefile" | head -1)}"
 RELEASE="${RELEASE:-1}"
 DIST="${DIST:-"$ROOT/dist"}"
-MAINTAINER="Adam Mladý <admin@elevated.ovh>"
+MAINTAINER="Adam Mladý <adam.mlady@elevated.red>"
 URL="https://github.com/TheElevatedOne/ghost-dl"
 DESC_SHORT="KHInsider game OST downloader"
 

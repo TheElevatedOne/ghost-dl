@@ -2,7 +2,7 @@ Package: ghost-dl
 Version: @@VERSION@@-1
 Section: sound
 Priority: optional
-Maintainer: Adam Mladý <admin@elevated.ovh>
+Maintainer: Adam Mladý <adam.mlady@elevated.red>
 Homepage: https://github.com/TheElevatedOne/ghost-dl
 Architecture: @@ARCH@@
 Installed-Size: @@SIZE@@
